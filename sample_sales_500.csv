@@ -1,0 +1,501 @@
+Order_ID,Region,Category,Sales,Profit
+ORD1000,West,Office Supplies,117.06,110.52
+ORD1001,South,Office Supplies,267.96,-30.3
+ORD1002,East,Office Supplies,151.27,103.07
+ORD1003,West,Office Supplies,83.37,-40.73
+ORD1004,North,Furniture,100.25,94.03
+ORD1005,South,Office Supplies,395.99,64.98
+ORD1006,North,Furniture,77.04,-27.98
+ORD1007,East,Technology,481.16,133.45
+ORD1008,East,Technology,444.09,56.7
+ORD1009,West,Office Supplies,425.69,127.78
+ORD1010,West,Furniture,222.41,91.16
+ORD1011,South,Technology,61.38,187.8
+ORD1012,West,Office Supplies,480.81,102.27
+ORD1013,South,Technology,455.55,145.75
+ORD1014,West,Technology,237.62,96.92
+ORD1015,West,Office Supplies,443.37,-23.07
+ORD1016,North,Office Supplies,79.8,7.97
+ORD1017,East,Technology,432.6,37.5
+ORD1018,South,Office Supplies,350.2,158.07
+ORD1019,East,Technology,272.74,73.29
+ORD1020,North,Technology,251.97,166.54
+ORD1021,West,Technology,206.86,-4.47
+ORD1022,North,Furniture,298.06,89.6
+ORD1023,North,Furniture,474.69,53.31
+ORD1024,East,Technology,162.89,4.57
+ORD1025,North,Furniture,495.98,79.82
+ORD1026,East,Office Supplies,454.88,-8.66
+ORD1027,North,Technology,78.7,81.8
+ORD1028,South,Furniture,440.59,146.75
+ORD1029,South,Furniture,180.2,-36.34
+ORD1030,South,Furniture,275.71,10.01
+ORD1031,West,Furniture,351.35,168.57
+ORD1032,South,Technology,83.76,154.01
+ORD1033,South,Office Supplies,97.43,176.19
+ORD1034,East,Furniture,438.47,119.28
+ORD1035,South,Furniture,218.41,156.74
+ORD1036,North,Furniture,159.68,139.59
+ORD1037,West,Technology,494.79,-34.21
+ORD1038,North,Furniture,427.21,163.44
+ORD1039,North,Office Supplies,58.15,45.01
+ORD1040,West,Furniture,195.7,-49.36
+ORD1041,South,Technology,351.31,-7.22
+ORD1042,West,Office Supplies,305.11,-9.71
+ORD1043,West,Office Supplies,382.02,-18.29
+ORD1044,East,Technology,336.37,12.05
+ORD1045,West,Technology,324.03,25.92
+ORD1046,South,Office Supplies,365.18,68.98
+ORD1047,West,Office Supplies,129.73,2.28
+ORD1048,South,Furniture,157.32,9.08
+ORD1049,South,Furniture,466.5,-1.84
+ORD1050,East,Furniture,146.13,190.78
+ORD1051,North,Office Supplies,180.64,-1.08
+ORD1052,North,Furniture,263.01,189.03
+ORD1053,West,Technology,262.63,18.88
+ORD1054,South,Technology,275.07,133.71
+ORD1055,North,Furniture,380.27,-46.25
+ORD1056,North,Technology,164.59,52.37
+ORD1057,South,Office Supplies,169.7,151.22
+ORD1058,East,Office Supplies,439.17,198.89
+ORD1059,South,Office Supplies,442.12,60.7
+ORD1060,West,Furniture,348.92,198.12
+ORD1061,East,Technology,340.93,0.24
+ORD1062,North,Technology,235.5,21.97
+ORD1063,South,Technology,190.23,47.96
+ORD1064,South,Furniture,408.54,111.28
+ORD1065,West,Technology,148.18,3.7
+ORD1066,West,Office Supplies,361.8,-36.35
+ORD1067,East,Furniture,164.41,170.15
+ORD1068,West,Office Supplies,127.96,75.33
+ORD1069,South,Technology,296.44,167.88
+ORD1070,South,Technology,370.41,166.47
+ORD1071,West,Furniture,266.9,-45.99
+ORD1072,South,Technology,85.46,-28.15
+ORD1073,West,Technology,156.0,135.44
+ORD1074,North,Technology,490.09,159.91
+ORD1075,North,Office Supplies,323.72,163.32
+ORD1076,South,Office Supplies,444.27,143.09
+ORD1077,South,Office Supplies,405.03,76.07
+ORD1078,South,Office Supplies,201.79,-24.79
+ORD1079,North,Furniture,116.01,37.21
+ORD1080,North,Furniture,346.78,167.7
+ORD1081,South,Furniture,446.75,37.7
+ORD1082,North,Technology,146.41,193.32
+ORD1083,East,Technology,269.22,196.75
+ORD1084,South,Furniture,308.81,53.98
+ORD1085,West,Office Supplies,497.79,5.38
+ORD1086,North,Office Supplies,412.76,115.38
+ORD1087,East,Office Supplies,120.64,65.95
+ORD1088,South,Office Supplies,467.93,48.2
+ORD1089,East,Technology,400.75,148.17
+ORD1090,East,Furniture,458.85,-40.84
+ORD1091,South,Furniture,204.94,162.61
+ORD1092,North,Office Supplies,150.78,37.66
+ORD1093,South,Office Supplies,462.64,33.36
+ORD1094,West,Furniture,301.99,-33.73
+ORD1095,South,Furniture,99.75,-29.87
+ORD1096,North,Furniture,294.96,104.51
+ORD1097,South,Furniture,256.23,40.59
+ORD1098,East,Office Supplies,425.82,166.4
+ORD1099,West,Office Supplies,426.55,-39.6
+ORD1100,West,Furniture,123.77,77.42
+ORD1101,North,Office Supplies,203.13,110.75
+ORD1102,East,Technology,120.52,72.51
+ORD1103,South,Furniture,322.03,15.39
+ORD1104,North,Furniture,192.25,169.29
+ORD1105,West,Technology,174.99,136.97
+ORD1106,North,Technology,134.51,126.9
+ORD1107,South,Technology,275.98,124.02
+ORD1108,East,Office Supplies,176.65,137.03
+ORD1109,South,Office Supplies,276.71,-25.53
+ORD1110,East,Furniture,94.66,198.95
+ORD1111,North,Technology,356.64,-43.07
+ORD1112,West,Technology,203.71,157.42
+ORD1113,East,Technology,377.56,37.72
+ORD1114,East,Technology,233.74,23.52
+ORD1115,North,Office Supplies,374.53,42.14
+ORD1116,South,Furniture,268.5,122.44
+ORD1117,West,Furniture,275.31,177.75
+ORD1118,West,Technology,432.36,171.22
+ORD1119,South,Technology,234.7,113.52
+ORD1120,East,Office Supplies,407.19,15.94
+ORD1121,East,Technology,187.7,168.1
+ORD1122,North,Office Supplies,370.81,151.99
+ORD1123,South,Furniture,377.43,129.35
+ORD1124,West,Furniture,450.77,157.8
+ORD1125,South,Office Supplies,133.0,149.49
+ORD1126,West,Technology,302.43,77.32
+ORD1127,East,Technology,344.47,111.11
+ORD1128,West,Technology,93.47,111.38
+ORD1129,East,Technology,485.52,195.18
+ORD1130,West,Office Supplies,322.09,57.78
+ORD1131,North,Technology,53.94,-18.75
+ORD1132,South,Technology,370.71,143.09
+ORD1133,South,Office Supplies,457.96,33.48
+ORD1134,East,Office Supplies,374.41,6.71
+ORD1135,East,Technology,114.6,123.29
+ORD1136,West,Office Supplies,457.31,-24.7
+ORD1137,North,Technology,379.79,42.18
+ORD1138,North,Furniture,356.16,146.96
+ORD1139,East,Technology,186.68,13.09
+ORD1140,East,Furniture,214.98,74.03
+ORD1141,North,Office Supplies,216.62,164.27
+ORD1142,South,Furniture,466.19,101.91
+ORD1143,South,Office Supplies,355.43,77.47
+ORD1144,West,Office Supplies,447.98,-33.29
+ORD1145,North,Technology,78.33,56.28
+ORD1146,East,Technology,197.6,143.11
+ORD1147,North,Furniture,492.21,127.95
+ORD1148,North,Office Supplies,156.82,142.91
+ORD1149,North,Technology,333.58,100.81
+ORD1150,South,Office Supplies,403.65,103.53
+ORD1151,West,Technology,220.89,59.82
+ORD1152,North,Office Supplies,347.48,97.7
+ORD1153,West,Technology,341.64,90.13
+ORD1154,East,Technology,485.63,164.97
+ORD1155,East,Furniture,290.75,79.14
+ORD1156,East,Office Supplies,454.14,-42.38
+ORD1157,South,Furniture,456.62,54.81
+ORD1158,West,Furniture,53.13,23.73
+ORD1159,East,Technology,366.54,82.15
+ORD1160,East,Technology,130.72,197.68
+ORD1161,West,Office Supplies,301.2,-34.45
+ORD1162,West,Technology,487.1,106.78
+ORD1163,East,Technology,444.87,-17.33
+ORD1164,North,Technology,72.08,156.88
+ORD1165,East,Office Supplies,56.98,190.21
+ORD1166,East,Furniture,214.49,161.32
+ORD1167,West,Furniture,337.61,37.3
+ORD1168,North,Technology,273.6,-31.24
+ORD1169,East,Office Supplies,79.11,191.54
+ORD1170,South,Office Supplies,250.61,-9.67
+ORD1171,North,Furniture,296.23,-20.16
+ORD1172,East,Furniture,218.75,-13.37
+ORD1173,East,Furniture,391.4,74.27
+ORD1174,South,Technology,455.48,-5.54
+ORD1175,South,Technology,414.7,167.21
+ORD1176,West,Furniture,315.93,165.15
+ORD1177,West,Office Supplies,428.51,26.09
+ORD1178,West,Furniture,71.24,156.22
+ORD1179,South,Office Supplies,461.45,192.71
+ORD1180,North,Furniture,248.27,-9.24
+ORD1181,West,Office Supplies,264.24,75.64
+ORD1182,East,Office Supplies,399.28,49.94
+ORD1183,East,Technology,222.16,11.59
+ORD1184,West,Furniture,489.83,57.33
+ORD1185,West,Office Supplies,422.97,58.79
+ORD1186,East,Furniture,444.56,199.85
+ORD1187,East,Technology,283.3,155.65
+ORD1188,North,Furniture,490.42,127.91
+ORD1189,East,Furniture,477.97,69.01
+ORD1190,East,Office Supplies,100.75,17.21
+ORD1191,South,Technology,477.39,106.84
+ORD1192,East,Technology,95.69,-47.16
+ORD1193,East,Technology,470.27,69.69
+ORD1194,West,Technology,499.5,-42.1
+ORD1195,West,Furniture,280.91,51.67
+ORD1196,East,Office Supplies,375.49,165.78
+ORD1197,North,Technology,308.58,125.35
+ORD1198,East,Furniture,230.55,20.44
+ORD1199,East,Office Supplies,354.73,129.42
+ORD1200,South,Furniture,476.82,91.85
+ORD1201,East,Office Supplies,56.04,144.63
+ORD1202,North,Office Supplies,136.41,118.85
+ORD1203,North,Office Supplies,423.55,197.43
+ORD1204,East,Office Supplies,315.19,53.34
+ORD1205,North,Technology,185.72,78.1
+ORD1206,East,Office Supplies,241.38,-11.11
+ORD1207,East,Furniture,107.66,58.78
+ORD1208,East,Office Supplies,416.78,76.81
+ORD1209,South,Technology,492.46,178.46
+ORD1210,South,Furniture,436.41,133.37
+ORD1211,West,Furniture,494.21,93.42
+ORD1212,East,Office Supplies,346.74,48.49
+ORD1213,South,Office Supplies,53.66,174.27
+ORD1214,East,Furniture,246.44,188.53
+ORD1215,North,Technology,137.38,10.27
+ORD1216,West,Office Supplies,464.88,55.03
+ORD1217,North,Office Supplies,333.95,13.56
+ORD1218,South,Furniture,251.94,82.08
+ORD1219,North,Technology,453.12,-15.99
+ORD1220,East,Office Supplies,78.19,79.54
+ORD1221,South,Furniture,436.53,128.26
+ORD1222,North,Office Supplies,149.0,167.97
+ORD1223,South,Office Supplies,73.77,190.75
+ORD1224,North,Technology,493.72,99.94
+ORD1225,South,Furniture,62.81,155.15
+ORD1226,South,Office Supplies,199.35,74.31
+ORD1227,West,Technology,348.63,75.61
+ORD1228,North,Technology,52.0,157.8
+ORD1229,East,Technology,270.65,131.43
+ORD1230,West,Technology,244.91,33.39
+ORD1231,West,Furniture,328.33,148.05
+ORD1232,West,Furniture,438.17,181.97
+ORD1233,North,Furniture,145.51,199.33
+ORD1234,East,Technology,108.99,48.36
+ORD1235,North,Office Supplies,57.05,29.8
+ORD1236,East,Furniture,318.18,109.61
+ORD1237,South,Office Supplies,193.17,8.72
+ORD1238,East,Technology,212.12,-29.02
+ORD1239,West,Office Supplies,273.24,184.54
+ORD1240,North,Office Supplies,157.57,34.66
+ORD1241,West,Office Supplies,494.78,171.88
+ORD1242,South,Technology,193.65,73.32
+ORD1243,East,Technology,84.62,-20.24
+ORD1244,West,Technology,338.3,185.4
+ORD1245,East,Office Supplies,425.07,-20.02
+ORD1246,West,Furniture,468.65,-13.67
+ORD1247,West,Furniture,143.78,36.7
+ORD1248,North,Technology,381.58,-48.06
+ORD1249,West,Furniture,264.29,-30.43
+ORD1250,South,Office Supplies,384.05,69.48
+ORD1251,East,Office Supplies,254.68,8.92
+ORD1252,South,Office Supplies,463.39,44.13
+ORD1253,North,Office Supplies,198.47,157.54
+ORD1254,West,Technology,327.04,59.68
+ORD1255,West,Furniture,398.31,15.65
+ORD1256,North,Furniture,381.59,84.58
+ORD1257,West,Furniture,244.79,187.3
+ORD1258,South,Office Supplies,300.9,119.69
+ORD1259,East,Office Supplies,101.71,177.43
+ORD1260,East,Office Supplies,247.82,-6.46
+ORD1261,East,Furniture,145.57,83.67
+ORD1262,South,Technology,347.18,136.41
+ORD1263,North,Office Supplies,397.71,189.67
+ORD1264,North,Furniture,233.43,1.76
+ORD1265,West,Furniture,324.32,7.84
+ORD1266,East,Technology,357.8,159.1
+ORD1267,West,Office Supplies,391.68,122.44
+ORD1268,North,Furniture,343.37,163.8
+ORD1269,West,Office Supplies,355.7,164.39
+ORD1270,West,Office Supplies,492.54,85.93
+ORD1271,East,Office Supplies,292.33,115.49
+ORD1272,East,Furniture,447.99,51.82
+ORD1273,East,Office Supplies,101.69,165.45
+ORD1274,North,Furniture,102.89,-27.23
+ORD1275,East,Technology,358.3,144.97
+ORD1276,East,Furniture,51.76,61.51
+ORD1277,North,Furniture,205.48,46.78
+ORD1278,East,Technology,124.34,174.57
+ORD1279,West,Technology,403.4,-24.56
+ORD1280,East,Office Supplies,350.44,126.02
+ORD1281,West,Furniture,187.44,119.64
+ORD1282,North,Office Supplies,404.45,172.43
+ORD1283,West,Office Supplies,375.52,20.82
+ORD1284,South,Office Supplies,439.45,51.86
+ORD1285,South,Office Supplies,164.07,31.05
+ORD1286,West,Office Supplies,443.26,60.14
+ORD1287,South,Technology,324.13,198.97
+ORD1288,North,Technology,197.75,17.24
+ORD1289,East,Office Supplies,401.67,96.75
+ORD1290,North,Furniture,436.01,141.06
+ORD1291,East,Furniture,281.48,177.8
+ORD1292,North,Technology,442.67,-5.17
+ORD1293,East,Furniture,250.16,27.18
+ORD1294,North,Technology,124.79,122.12
+ORD1295,North,Technology,332.7,86.82
+ORD1296,West,Office Supplies,385.73,155.45
+ORD1297,North,Furniture,183.58,17.32
+ORD1298,East,Furniture,425.18,0.77
+ORD1299,South,Technology,299.62,171.19
+ORD1300,North,Furniture,310.14,-42.98
+ORD1301,North,Technology,80.39,126.11
+ORD1302,East,Furniture,222.35,-25.7
+ORD1303,West,Technology,340.79,-44.33
+ORD1304,South,Furniture,409.61,25.01
+ORD1305,East,Furniture,346.04,148.08
+ORD1306,West,Office Supplies,76.65,-2.0
+ORD1307,West,Office Supplies,219.95,2.3
+ORD1308,South,Technology,375.55,178.4
+ORD1309,West,Office Supplies,123.63,197.38
+ORD1310,South,Office Supplies,451.23,109.02
+ORD1311,South,Office Supplies,160.19,105.19
+ORD1312,West,Technology,201.78,119.21
+ORD1313,East,Office Supplies,205.77,45.85
+ORD1314,East,Furniture,404.48,18.02
+ORD1315,South,Office Supplies,436.73,51.21
+ORD1316,East,Technology,204.73,-9.74
+ORD1317,South,Technology,465.19,23.21
+ORD1318,North,Furniture,204.66,115.13
+ORD1319,North,Technology,211.3,71.17
+ORD1320,West,Technology,467.35,145.34
+ORD1321,North,Technology,376.87,-2.31
+ORD1322,South,Technology,428.46,124.38
+ORD1323,South,Office Supplies,384.15,121.56
+ORD1324,South,Office Supplies,384.88,-27.83
+ORD1325,East,Technology,270.74,-9.55
+ORD1326,East,Furniture,149.16,14.18
+ORD1327,East,Technology,54.42,-6.53
+ORD1328,East,Technology,220.61,84.91
+ORD1329,South,Office Supplies,453.04,4.32
+ORD1330,West,Technology,237.23,62.55
+ORD1331,West,Office Supplies,396.71,-2.95
+ORD1332,South,Office Supplies,486.93,-26.27
+ORD1333,South,Furniture,288.93,81.37
+ORD1334,North,Technology,243.98,30.48
+ORD1335,North,Technology,81.86,11.72
+ORD1336,North,Furniture,63.63,-1.57
+ORD1337,South,Furniture,232.75,152.12
+ORD1338,East,Office Supplies,312.23,145.8
+ORD1339,South,Technology,202.46,194.3
+ORD1340,North,Technology,261.64,166.72
+ORD1341,North,Furniture,366.64,198.77
+ORD1342,South,Technology,381.67,192.85
+ORD1343,East,Office Supplies,297.51,7.29
+ORD1344,North,Technology,384.77,196.53
+ORD1345,South,Office Supplies,358.83,-44.3
+ORD1346,North,Furniture,351.05,86.0
+ORD1347,South,Technology,245.67,76.93
+ORD1348,East,Furniture,482.1,-31.18
+ORD1349,North,Furniture,377.15,-23.06
+ORD1350,North,Office Supplies,281.63,26.2
+ORD1351,South,Furniture,97.48,-27.62
+ORD1352,South,Furniture,288.27,117.11
+ORD1353,North,Technology,293.48,67.72
+ORD1354,West,Technology,177.82,105.18
+ORD1355,West,Office Supplies,123.1,-24.79
+ORD1356,South,Technology,161.68,86.17
+ORD1357,North,Technology,141.79,29.19
+ORD1358,North,Office Supplies,427.33,15.94
+ORD1359,West,Technology,376.59,-32.3
+ORD1360,West,Technology,352.25,-41.76
+ORD1361,West,Office Supplies,318.01,33.75
+ORD1362,South,Furniture,213.57,163.95
+ORD1363,West,Office Supplies,90.67,-29.25
+ORD1364,East,Technology,276.98,81.37
+ORD1365,West,Office Supplies,413.01,157.73
+ORD1366,East,Office Supplies,152.29,53.33
+ORD1367,North,Technology,476.56,142.27
+ORD1368,North,Office Supplies,334.9,-35.59
+ORD1369,South,Technology,447.5,-47.79
+ORD1370,East,Technology,448.6,126.14
+ORD1371,East,Office Supplies,113.25,-2.58
+ORD1372,South,Furniture,65.31,-15.14
+ORD1373,South,Technology,195.24,156.22
+ORD1374,North,Furniture,230.98,154.5
+ORD1375,East,Office Supplies,319.34,40.14
+ORD1376,North,Furniture,490.86,7.55
+ORD1377,East,Office Supplies,87.89,67.55
+ORD1378,North,Technology,221.34,173.36
+ORD1379,South,Office Supplies,441.5,159.4
+ORD1380,East,Office Supplies,284.6,15.27
+ORD1381,East,Furniture,153.15,55.82
+ORD1382,East,Furniture,141.09,63.0
+ORD1383,East,Technology,412.57,65.1
+ORD1384,North,Technology,197.37,109.61
+ORD1385,South,Furniture,229.03,55.71
+ORD1386,North,Technology,261.51,102.38
+ORD1387,South,Office Supplies,410.98,24.16
+ORD1388,East,Technology,431.27,63.0
+ORD1389,South,Office Supplies,368.16,51.55
+ORD1390,South,Office Supplies,498.96,154.42
+ORD1391,South,Office Supplies,219.9,86.33
+ORD1392,South,Office Supplies,467.33,75.15
+ORD1393,South,Technology,462.38,23.24
+ORD1394,North,Office Supplies,209.93,-4.93
+ORD1395,East,Furniture,334.96,165.93
+ORD1396,South,Technology,404.02,183.4
+ORD1397,East,Technology,323.37,7.18
+ORD1398,South,Furniture,129.65,80.63
+ORD1399,East,Technology,194.86,42.62
+ORD1400,North,Technology,413.7,-12.56
+ORD1401,South,Office Supplies,155.58,13.28
+ORD1402,North,Furniture,336.55,92.45
+ORD1403,South,Technology,424.58,125.53
+ORD1404,South,Furniture,410.45,-14.24
+ORD1405,West,Office Supplies,377.87,124.57
+ORD1406,East,Furniture,356.68,161.3
+ORD1407,East,Furniture,214.12,-19.66
+ORD1408,East,Furniture,228.47,169.64
+ORD1409,West,Office Supplies,469.81,57.08
+ORD1410,South,Office Supplies,410.27,131.12
+ORD1411,West,Technology,338.18,101.51
+ORD1412,South,Technology,268.95,191.06
+ORD1413,North,Furniture,153.58,187.34
+ORD1414,South,Office Supplies,281.38,110.24
+ORD1415,North,Technology,468.95,13.75
+ORD1416,East,Office Supplies,364.76,9.47
+ORD1417,North,Technology,308.52,-25.74
+ORD1418,North,Technology,387.75,-10.86
+ORD1419,West,Office Supplies,185.93,-18.67
+ORD1420,West,Furniture,108.87,49.71
+ORD1421,North,Furniture,176.88,173.18
+ORD1422,West,Furniture,179.75,6.99
+ORD1423,East,Technology,355.76,100.34
+ORD1424,West,Office Supplies,180.55,175.47
+ORD1425,West,Furniture,442.02,115.26
+ORD1426,East,Office Supplies,278.62,70.1
+ORD1427,West,Office Supplies,212.46,38.98
+ORD1428,East,Technology,446.97,109.0
+ORD1429,North,Furniture,480.27,106.32
+ORD1430,North,Office Supplies,297.84,53.52
+ORD1431,East,Furniture,237.09,185.45
+ORD1432,South,Office Supplies,197.53,182.8
+ORD1433,South,Office Supplies,124.83,61.94
+ORD1434,North,Furniture,335.35,124.61
+ORD1435,South,Office Supplies,155.16,98.14
+ORD1436,North,Furniture,340.15,127.66
+ORD1437,North,Furniture,453.5,-22.61
+ORD1438,East,Office Supplies,380.95,165.01
+ORD1439,South,Technology,378.26,-45.54
+ORD1440,North,Office Supplies,141.25,95.38
+ORD1441,North,Office Supplies,180.13,137.8
+ORD1442,South,Furniture,94.3,167.97
+ORD1443,North,Office Supplies,398.15,-46.82
+ORD1444,North,Furniture,197.29,86.59
+ORD1445,North,Office Supplies,84.42,159.63
+ORD1446,South,Technology,189.42,17.26
+ORD1447,East,Technology,442.54,138.33
+ORD1448,West,Technology,356.85,131.33
+ORD1449,North,Technology,236.2,74.44
+ORD1450,West,Technology,200.43,8.68
+ORD1451,South,Furniture,320.06,-34.92
+ORD1452,East,Technology,482.12,93.2
+ORD1453,East,Office Supplies,200.78,7.96
+ORD1454,East,Office Supplies,391.96,-12.16
+ORD1455,East,Technology,275.37,103.96
+ORD1456,North,Furniture,354.98,-10.45
+ORD1457,East,Technology,232.48,-29.28
+ORD1458,West,Office Supplies,319.74,-48.1
+ORD1459,West,Technology,402.62,90.73
+ORD1460,West,Office Supplies,372.46,-35.95
+ORD1461,East,Office Supplies,246.22,145.16
+ORD1462,South,Office Supplies,320.1,128.09
+ORD1463,East,Office Supplies,408.22,15.44
+ORD1464,South,Office Supplies,319.14,42.52
+ORD1465,North,Office Supplies,357.83,58.25
+ORD1466,West,Technology,352.54,-20.88
+ORD1467,North,Office Supplies,329.37,159.17
+ORD1468,West,Technology,222.98,119.13
+ORD1469,South,Technology,349.36,180.18
+ORD1470,South,Office Supplies,369.41,-47.23
+ORD1471,East,Technology,180.79,37.07
+ORD1472,North,Furniture,421.4,42.04
+ORD1473,South,Technology,158.5,103.97
+ORD1474,East,Furniture,421.61,40.35
+ORD1475,South,Office Supplies,90.22,107.06
+ORD1476,East,Technology,102.77,60.62
+ORD1477,East,Technology,429.95,124.62
+ORD1478,South,Office Supplies,128.52,132.77
+ORD1479,West,Furniture,226.7,116.89
+ORD1480,East,Furniture,150.44,-47.08
+ORD1481,East,Furniture,337.65,125.36
+ORD1482,North,Furniture,269.45,112.4
+ORD1483,West,Office Supplies,366.92,59.75
+ORD1484,South,Furniture,366.89,51.02
+ORD1485,West,Office Supplies,423.45,-31.74
+ORD1486,North,Technology,445.63,58.89
+ORD1487,South,Furniture,86.05,-5.69
+ORD1488,North,Furniture,144.21,17.82
+ORD1489,West,Office Supplies,110.95,181.78
+ORD1490,West,Technology,252.51,-4.05
+ORD1491,North,Furniture,310.63,-38.63
+ORD1492,South,Technology,135.81,-48.21
+ORD1493,South,Technology,292.22,95.07
+ORD1494,North,Office Supplies,467.48,85.46
+ORD1495,West,Furniture,451.47,-47.21
+ORD1496,West,Technology,55.17,157.58
+ORD1497,North,Technology,123.62,85.54
+ORD1498,East,Technology,451.23,-44.13
+ORD1499,West,Technology,375.88,172.23
